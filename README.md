@@ -1,6 +1,7 @@
 # Ajuri — Gerenciador de Tarefas
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+
 Aplicação web de gerenciamento de tarefas em grupo, feita com **Python e Flask**. O sistema permite cadastrar contatos, criar tarefas, atribuí-las a um contato responsável e acompanhar o andamento por status coloridos.
 
 Projeto acadêmico desenvolvido em equipe, com versionamento no GitHub.
